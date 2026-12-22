@@ -1,11 +1,11 @@
 {
   "repository": "adguardhome-custom",
-  "updatedAt": "2026-11-28T03:00:09.876Z",
+  "updatedAt": "2026-12-22T02:22:43.788Z",
   "totals": {
-    "date": "2026-11-28",
-    "commits": 4777,
-    "tags": 331,
-    "releases": 331
+    "date": "2026-12-22",
+    "commits": 4862,
+    "tags": 342,
+    "releases": 342
   },
   "points": [
     {
@@ -8649,34 +8649,250 @@
       "releases": 329
     },
     {
+      "date": "2026-10-01",
+      "commits": 4773,
+      "tags": 329,
+      "releases": 329
+    },
+    {
+      "date": "2026-10-02",
+      "commits": 4776,
+      "tags": 329,
+      "releases": 329
+    },
+    {
+      "date": "2026-10-06",
+      "commits": 4778,
+      "tags": 329,
+      "releases": 329
+    },
+    {
+      "date": "2026-10-07",
+      "commits": 4779,
+      "tags": 329,
+      "releases": 329
+    },
+    {
       "date": "2026-10-08",
-      "commits": 4774,
+      "commits": 4784,
       "tags": 330,
       "releases": 330
     },
     {
       "date": "2026-10-09",
-      "commits": 4775,
+      "commits": 4785,
       "tags": 331,
       "releases": 331
+    },
+    {
+      "date": "2026-10-13",
+      "commits": 4786,
+      "tags": 331,
+      "releases": 331
+    },
+    {
+      "date": "2026-10-14",
+      "commits": 4787,
+      "tags": 331,
+      "releases": 331
+    },
+    {
+      "date": "2026-10-15",
+      "commits": 4790,
+      "tags": 331,
+      "releases": 331
+    },
+    {
+      "date": "2026-10-16",
+      "commits": 4791,
+      "tags": 331,
+      "releases": 331
+    },
+    {
+      "date": "2026-10-20",
+      "commits": 4792,
+      "tags": 331,
+      "releases": 331
+    },
+    {
+      "date": "2026-10-23",
+      "commits": 4793,
+      "tags": 331,
+      "releases": 331
+    },
+    {
+      "date": "2026-10-27",
+      "commits": 4794,
+      "tags": 331,
+      "releases": 331
+    },
+    {
+      "date": "2026-10-30",
+      "commits": 4796,
+      "tags": 331,
+      "releases": 331
+    },
+    {
+      "date": "2026-11-02",
+      "commits": 4798,
+      "tags": 331,
+      "releases": 331
+    },
+    {
+      "date": "2026-11-03",
+      "commits": 4800,
+      "tags": 332,
+      "releases": 332
+    },
+    {
+      "date": "2026-11-05",
+      "commits": 4800,
+      "tags": 333,
+      "releases": 333
+    },
+    {
+      "date": "2026-11-09",
+      "commits": 4804,
+      "tags": 333,
+      "releases": 333
+    },
+    {
+      "date": "2026-11-10",
+      "commits": 4805,
+      "tags": 333,
+      "releases": 333
+    },
+    {
+      "date": "2026-11-11",
+      "commits": 4811,
+      "tags": 333,
+      "releases": 333
+    },
+    {
+      "date": "2026-11-12",
+      "commits": 4813,
+      "tags": 333,
+      "releases": 333
+    },
+    {
+      "date": "2026-11-13",
+      "commits": 4814,
+      "tags": 333,
+      "releases": 333
+    },
+    {
+      "date": "2026-11-16",
+      "commits": 4818,
+      "tags": 333,
+      "releases": 333
+    },
+    {
+      "date": "2026-11-17",
+      "commits": 4821,
+      "tags": 333,
+      "releases": 333
+    },
+    {
+      "date": "2026-11-18",
+      "commits": 4823,
+      "tags": 333,
+      "releases": 333
     },
     {
       "date": "2026-11-19",
-      "commits": 4776,
-      "tags": 331,
-      "releases": 331
+      "commits": 4826,
+      "tags": 334,
+      "releases": 334
+    },
+    {
+      "date": "2026-11-20",
+      "commits": 4834,
+      "tags": 334,
+      "releases": 334
     },
     {
       "date": "2026-11-21",
-      "commits": 4777,
-      "tags": 331,
-      "releases": 331
+      "commits": 4835,
+      "tags": 334,
+      "releases": 334
     },
     {
-      "date": "2026-11-28",
-      "commits": 4777,
-      "tags": 331,
-      "releases": 331
+      "date": "2026-11-23",
+      "commits": 4839,
+      "tags": 335,
+      "releases": 335
+    },
+    {
+      "date": "2026-11-24",
+      "commits": 4841,
+      "tags": 335,
+      "releases": 335
+    },
+    {
+      "date": "2026-11-25",
+      "commits": 4842,
+      "tags": 335,
+      "releases": 335
+    },
+    {
+      "date": "2026-11-27",
+      "commits": 4845,
+      "tags": 335,
+      "releases": 335
+    },
+    {
+      "date": "2026-11-30",
+      "commits": 4849,
+      "tags": 335,
+      "releases": 335
+    },
+    {
+      "date": "2026-12-01",
+      "commits": 4850,
+      "tags": 335,
+      "releases": 335
+    },
+    {
+      "date": "2026-12-02",
+      "commits": 4851,
+      "tags": 336,
+      "releases": 336
+    },
+    {
+      "date": "2026-12-03",
+      "commits": 4853,
+      "tags": 336,
+      "releases": 336
+    },
+    {
+      "date": "2026-12-06",
+      "commits": 4854,
+      "tags": 336,
+      "releases": 336
+    },
+    {
+      "date": "2026-12-07",
+      "commits": 4856,
+      "tags": 338,
+      "releases": 338
+    },
+    {
+      "date": "2026-12-16",
+      "commits": 4859,
+      "tags": 339,
+      "releases": 339
+    },
+    {
+      "date": "2026-12-17",
+      "commits": 4862,
+      "tags": 342,
+      "releases": 342
+    },
+    {
+      "date": "2026-12-22",
+      "commits": 4862,
+      "tags": 342,
+      "releases": 342
     }
   ]
 }
